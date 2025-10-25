@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventastico</title>
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+    <header>
+        <span style='font-size:100px;'></span>
+    <h1>EVENT&#128992ASTICO</h1>
+    <nav class="btninicio">
+    <button class="btninicio">Inicio</button>
+    <button>¿Cómo Funciona?</button>
+    <button>Ayuda</button>
+    </nav>
+    <nav class="btnregistroevento">
+    <button class="btnregistro">Registro</button>
+    <button class="btnevento">Crear Evento</button>
+    </nav>
+    </header>
+    <img id="imagen" src="./Multimedia/mapa-1.png" alt="Mapa de eventos cercanos en tu ciudad">
+    <div class="btns">
+    <button id="btneventos">Eventos Cercanos</button>
+    <button class="btnnuevos">Nuevos Eventos</button>
+    <div class="barra">
+    <input type="text" id="buscar" placeholder="Buscar eventos">
+    <button id="btnBuscar">Buscar</button>
+    </div>
+    <label for="orden">Ordenar por:</label>
+    <select id="orden">
+    <option value="relevancia">Ordenar por Relevancia</option>
+    <option value="fecha">Ordenar por Fecha</option>
+    </select>
+    </div>
+<section>
+    <div class="tecnologia">
+    <img class="fotoevento" src="./Multimedia/evento-tecnologia.jpg" alt="En la imagen se puede apreciar unas manos tecleando un notebook, la cual lo conecta a personas y datos de todo el mundo. ">
+    <div class="fecha">
+    <p class="dia">10</p>
+    <p class="mes">may</p>
+    </div>
+    <div class="info-evento">
+    <h2>Congreso de Tecnología</h2>
+    <div class="asistencia">
+    <p>Asistentes:</p>
+    <img src="./Multimedia/asistentes.png" alt="Asistentes" class="btnasistentes" style="cursor:pointer;">
+    <p class="numero">0</p>
+    </div>
+    </div>
+    </div>
+    <div class="verano">
+    <img class="fotoevento" src="./Multimedia/evento-verano.jpg" alt="En la imagen se puede apreciar unas banderillas flotando bajo un cielo despeado">
+    <div class="fecha">
+    <p class="dia">15 </p>
+    <p class="mes"> jul</p>
+    </div>
+    <div class="info-evento">
+    <h2>Fiesta de Verano</h2>
+    <div class="asistencia">
+    <p>asistentes:</p>
+    <img  src="./Multimedia/asistentes.png" alt="Asistentes" class="btnasistentes" style="cursor:pointer;">
+    <p class="numero">0</p>
+    </div>
+    </div>
+    </div>
+    <div class="navidad">
+    <img class="fotoevento" src="./Multimedia/evento-navidad.jpg" alt="En la imagen se puede apreciar una calle de noche decorada con luces y adornos navideños">
+    <div class="fecha">
+    <p class="dia">18</p>
+    <p class="mes">dic</p>
+    </div>
+    <div class="info-evento">
+    <h2>Posada Navideña</h2>
+    <div class="asistencia"><p>asistentes:</p>
+    <img src="./Multimedia/asistentes.png" alt="Asistentes" class="btnasistentes" style="cursor:pointer;">
+    <p class="numero">0</p>
+    </div>
+    </div>
+    </div>
+</section>
+    <script src="./Javascript/script.js"></script>
+</body>
+</html>
