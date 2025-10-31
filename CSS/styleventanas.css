@@ -106,20 +106,6 @@ header {
     transition: color 0.3s;
 }
 
-.nav-links li a:hover {
-    color: #e57373;
-/* === MENÚ HAMBURGUESA === */
-.menu-icon {
-    display: none;
-    font-size: 28px;
-    cursor: pointer;
-    color: rgb(175, 11, 230);
-}
-
-.menu-icon.active {
-    transform: rotate(90deg);
-    transition: transform 0.3s ease;
-}
 /* === CARRUSEL Y GALERÍAS === */
 .carousel img,
 .grilla img {
