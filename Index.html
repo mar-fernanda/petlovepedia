@@ -1,85 +1,68 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eventastico</title>
-    <link rel="stylesheet" href="./CSS/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis Mascotas</title>
+  <link rel="stylesheet" href="./CSS/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
 </head>
+
 <body>
-    <header>
-        <span style='font-size:100px;'></span>
-    <h1>EVENT&#128992ASTICO</h1>
-    <nav class="btninicio">
-    <button class="btninicio">Inicio</button>
-    <button>¿Cómo Funciona?</button>
-    <button>Ayuda</button>
+  <header>
+    <nav class="navbar">
+      <div class="logo-nombre">
+        <img src="../Multimedia/logo de un corazón r.png" alt="Logo" class="logo">
+        <h1>PetLovePedia</h1>
+      </div>
+
+      <div class="menu-icon">&#9776;</div>
+
+      <ul class="nav-links">
+        <li><a href="./index/chelesea.html">Chelsea</a></li>
+        <li><a href="./index/tadeo.html">Tadeo</a></li>
+        <li><a href="./index/arale.html">Arale</a></li>
+        <li class="login">
+          <button class="login-btn">Iniciar sesión</button>
+          <div class="login-options">
+            <button>Facebook</button>
+            <button>Gmail</button>
+          </div>
+        </li>
+      </ul>
     </nav>
-    <nav class="btnregistroevento">
-    <button class="btnregistro">Registro</button>
-    <button class="btnevento">Crear Evento</button>
-    </nav>
-    </header>
-    <img id="imagen" src="./Multimedia/mapa-1.png" alt="Mapa de eventos cercanos en tu ciudad">
-    <div class="btns">
-    <button id="btneventos">Eventos Cercanos</button>
-    <button class="btnnuevos">Nuevos Eventos</button>
-    <div class="barra">
-    <input type="text" id="buscar" placeholder="Buscar eventos">
-    <button id="btnBuscar">Buscar</button>
+  </header>
+
+  <main>
+    <section class="inicio">
+      <p>Chelsea, Tadeo y Arale les dan la bienvenida.</p>
+      <p>Porque los animales no solo son nuestros compañeros, son nuestra familia. Cada uno tiene un espacio grande en
+        nuestro corazón (¡y en Internet!).</p>
+    </section>
+
+    <section class="galeria">
+      <div class="grilla" onclick="location.href='#perros'">
+        <a href="./index/chelesea.html"><img src="../Multimedia/carrusel/chelsea-pasto (2).jpg" alt="Chelsea, una hermosa perrita pastor alemán"></a>
+        <h3>Chelsea</h3>
+      </div>
+      <div class="grilla" onclick="location.href='#gatos'">
+        <a href="./index/tadeo.html"><img src="../Multimedia/carrusel/tadeo-lindo.jpg" alt="Tadeo, un hermoso gatito"></a>
+        <h3>Tadeo</h3>
+      </div>
+      <div class="grilla" onclick="location.href='#otros'">
+        <a href="./index/arale.html"></a><img src="../Multimedia/carrusel/arita.jpg" alt="Arale, una hermosa gatita"></a>
+        <h3>Arale</h3>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div id="cookie-banner">
+      <p>🍪 "Un maullido es un mensaje directo al corazón. ¡Las cookies son para el corazón de la web!"</p>
+      <button id="accept-cookies">Aceptar</button>
     </div>
-    <label for="orden">Ordenar por:</label>
-    <select id="orden">
-    <option value="relevancia">Ordenar por Relevancia</option>
-    <option value="fecha">Ordenar por Fecha</option>
-    </select>
-    </div>
-<section>
-    <div class="tecnologia">
-    <img class="fotoevento" src="./Multimedia/evento-tecnologia.jpg" alt="En la imagen se puede apreciar unas manos tecleando un notebook, la cual lo conecta a personas y datos de todo el mundo. ">
-    <div class="fecha">
-    <p class="dia">10</p>
-    <p class="mes">may</p>
-    </div>
-    <div class="info-evento">
-    <h2>Congreso de Tecnología</h2>
-    <div class="asistencia">
-    <p>Asistentes:</p>
-    <img src="./Multimedia/asistentes.png" alt="Asistentes" class="btnasistentes" style="cursor:pointer;">
-    <p class="numero">0</p>
-    </div>
-    </div>
-    </div>
-    <div class="verano">
-    <img class="fotoevento" src="./Multimedia/evento-verano.jpg" alt="En la imagen se puede apreciar unas banderillas flotando bajo un cielo despeado">
-    <div class="fecha">
-    <p class="dia">15 </p>
-    <p class="mes"> jul</p>
-    </div>
-    <div class="info-evento">
-    <h2>Fiesta de Verano</h2>
-    <div class="asistencia">
-    <p>asistentes:</p>
-    <img  src="./Multimedia/asistentes.png" alt="Asistentes" class="btnasistentes" style="cursor:pointer;">
-    <p class="numero">0</p>
-    </div>
-    </div>
-    </div>
-    <div class="navidad">
-    <img class="fotoevento" src="./Multimedia/evento-navidad.jpg" alt="En la imagen se puede apreciar una calle de noche decorada con luces y adornos navideños">
-    <div class="fecha">
-    <p class="dia">18</p>
-    <p class="mes">dic</p>
-    </div>
-    <div class="info-evento">
-    <h2>Posada Navideña</h2>
-    <div class="asistencia"><p>asistentes:</p>
-    <img src="./Multimedia/asistentes.png" alt="Asistentes" class="btnasistentes" style="cursor:pointer;">
-    <p class="numero">0</p>
-    </div>
-    </div>
-    </div>
-</section>
-    <script src="./Javascript/script.js"></script>
+    <p>&copy; 2025 PetLovePedia</p>
+  </footer>
+  <script src="./Javascript/script.js"></script>
 </body>
 </html>
